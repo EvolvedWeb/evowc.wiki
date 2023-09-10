@@ -1,4 +1,4 @@
-# Evo-wc
+# Evo-wc Documentation
 
 Evo-wc is a web component transpiler that takes template file based on HTML and XML and created raw JavaScript Web Component files. These components rely solely on the base class `EvoElement` that is included. No other runtime frameworks, libraries or code is needed.
 
