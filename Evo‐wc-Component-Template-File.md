@@ -1,3 +1,5 @@
+## Component Template File
+
 The component template file is the source file for Evo component. It is based on XML. _We recommend using the `.html` file extension since editors handle color coding better._ Your component is defined using a `<component>` element. You must include the `tag="component-name"` attribute in the `<component>` element.
 
 ```html
