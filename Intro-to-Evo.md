@@ -8,7 +8,7 @@ I am pleased to announce the initial release of [Evo-wc](https://www.evowc.com/h
 
 Evo-wc, also called Evo and short for Evolved Web Components, is not just another JavaScript framework. It's a build-time compiler that transforms straightforward XML files, that look a lot like HTML files, into native custom element web components that can be used everywhere, including your favorite front-end framework.
 
-Because Evo generated components are based on the [Web Components](https://www.w3.org/wiki/WebComponents/) standard
+Because Evo generated components are based on the [Web Components](https://www.w3.org/wiki/WebComponents/) standard  it runs fast and will work in the browser with no additional libraries.
 
 ## Evo's Key Advantages
 
