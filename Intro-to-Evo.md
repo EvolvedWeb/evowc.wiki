@@ -71,6 +71,7 @@ An Evo source file contains the source code for one Web Component. At the top-mo
   <script>
     // JavaScript logic for your component
   </script>
+</component>
 ```
 
 * Root-Level Script: Optionally, you can include a `<script root>` tag for code that should be placed at the top of the generated JavaScript file. This is useful for imports, declaring constants, or shared functions.
@@ -83,6 +84,7 @@ An Evo source file contains the source code for one Web Component. At the top-mo
   <script root>
     // Code placed at the top of the generated JavaScript file
   </script>
+</component>
 ```
 
 With these tags, your Evo source file becomes a powerful tool for crafting web components efficiently. It's a clean, declarative way to create custom elements that work seamlessly within your web applications.
@@ -117,12 +119,12 @@ CPAs play a pivotal role in data binding within your component templates. You ca
   :message="str:Hello Evo"
   :count="int:0"
   :alt>
-<template>
-  <div :title="alt">
-    <p :text="message"></p>
-    <span :text="count"></span>
-  </div>
-</template>
+  <template>
+    <div :title="alt">
+      <p :text="message"></p>
+      <span :text="count"></span>
+    </div>
+  </template>
 </component>
 ```
 
@@ -137,10 +139,12 @@ Evo empowers you to conditionally show or hide elements in your DOM effortlessly
 Here's a practical example:
 
 ``` html
-<template>
-  <span $if="found">Items found: <span :text="#count"></span></span>
-  <span $if="!found">Nothing was found.</span>
-</template>
+<component tag="my-component" :found="bool:false">
+  <template>
+    <span $if="#found">Items found: <span :text="#count"></span></span>
+    <span $if="!#found">Nothing was found.</span>
+  </template>
+</component>
 ```
 
 Evo ensures that the elements are either included in the DOM or held outside of the DOM, depending on the condition. Say goodbye to verbose conditional logic, complex run-time logic, and hello to elegance.
