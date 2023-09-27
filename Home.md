@@ -8,6 +8,6 @@ Evo-wc, also known as Evo (short for Evolved Web Components), is not just anothe
 
 The documentation for Evo has moved to [https://www.evowc.com/docs](https://www.evowc.com/docs).
 
-# Getting started
+## Getting started
 
 Review the [Getting Started Page](https://www.evowc.com/get-started) for information on how to get started writing components or the [Examples Page](https://www.evowc.com/examples) to see some of the example components provided with Evo-wc.
